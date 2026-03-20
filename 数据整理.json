@@ -1,0 +1,543 @@
+[
+  {
+    "title": "Introducing GPT-5.4",
+    "title_zh": "OpenAI 发布 GPT-5.4",
+    "source": "OpenAI",
+    "source_category": "官方博客",
+    "region": "美国",
+    "published_at": "2026-03-05",
+    "content_type": "新模型发布",
+    "summary": "OpenAI 发布 GPT-5.4，并同步上线 ChatGPT、API 与 Codex。该模型将推理、编程和 agent 工作流能力整合到同一前沿模型中，强调专业工作场景下的准确性、效率与更少往返交互。它还支持最长 100 万 token 上下文、原生 computer use，以及更高效的工具搜索与调用。",
+    "key_points": [
+      "GPT-5.4 同时进入 ChatGPT、API 和 Codex",
+      "面向专业工作场景，重点覆盖文档、表格、演示文稿与复杂软件环境",
+      "支持原生 computer use，可驱动 agent 跨应用执行复杂任务",
+      "上下文窗口最高达 100 万 token，适合长链路工作流",
+      "相较 GPT-5.2 更节省 token，响应更快"
+    ],
+    "tags": ["OpenAI", "GPT-5.4", "大模型", "computer use", "agent"],
+    "importance": "high",
+    "why_it_matters": "这不是单点能力升级，而是 OpenAI 把“推理 + 编码 + 工具使用 + 软件操作”进一步收敛到统一工作模型中。对中国用户和开发者而言，它代表 AI 从问答助手向真正可交付工作的生产力系统继续推进。",
+    "original_url": "https://openai.com/index/introducing-gpt-5-4/"
+  },
+  {
+    "title": "Introducing ChatGPT for Excel and new financial data integrations",
+    "title_zh": "OpenAI 推出 ChatGPT for Excel，并扩展金融数据集成",
+    "source": "OpenAI",
+    "source_category": "官方博客",
+    "region": "美国",
+    "published_at": "2026-03-05",
+    "content_type": "新功能上线",
+    "summary": "OpenAI 将 ChatGPT 直接嵌入 Excel，以 beta 形式推出，支持在工作簿内构建、分析和更新模型。产品面向分析师、策略团队、研究人员与财务岗位，试图减少公式编写、链接追踪和模型修复等手工工作。同时还引入新的金融数据集成，使 ChatGPT 更贴近真实金融工作流。",
+    "key_points": [
+      "ChatGPT 可直接在 Excel 中构建、更新和分析表格模型",
+      "重点服务财务、研究、咨询和分析类岗位",
+      "降低公式编写和模型排错的人工成本",
+      "新增金融数据集成，增强真实业务场景可用性"
+    ],
+    "tags": ["OpenAI", "ChatGPT", "Excel", "金融分析", "办公自动化"],
+    "importance": "high",
+    "why_it_matters": "这类产品形态非常接近高频知识工作者的真实桌面环境。相比单独开一个聊天框，它更像是在直接切入 Excel 这个企业数据工作的主阵地，商业价值和付费意愿都更清晰。",
+    "original_url": "https://openai.com/index/chatgpt-for-excel/"
+  },
+  {
+    "title": "Codex Security: now in research preview",
+    "title_zh": "OpenAI 推出 Codex Security 研究预览版",
+    "source": "OpenAI",
+    "source_category": "官方博客",
+    "region": "美国",
+    "published_at": "2026-03-06",
+    "content_type": "新产品发布",
+    "summary": "OpenAI 发布 Codex Security，一款面向应用安全的 agent。它通过理解项目上下文来识别更复杂的安全漏洞，并给出更高置信度的修复建议，而不是堆砌噪音式报告。整体定位并非传统 SAST 报告替代，而是更接近具备代码理解与修复能力的安全协作体。",
+    "key_points": [
+      "Codex Security 面向应用安全与漏洞修复场景",
+      "通过深度项目上下文理解识别复杂漏洞",
+      "强调更高置信度发现与可执行修复方案",
+      "定位为 agentic security 工具，而非传统静态扫描器"
+    ],
+    "tags": ["OpenAI", "Codex Security", "AppSec", "安全代理", "代码安全"],
+    "importance": "high",
+    "why_it_matters": "安全是 AI coding 走向企业生产环境的关键拦路虎。OpenAI 单独推出安全 agent，说明编程助手市场正在从“写代码”扩展到“交付可上线代码”，安全链路会成为差异化竞争点。",
+    "original_url": "https://openai.com/index/codex-security-now-in-research-preview/"
+  },
+  {
+    "title": "New ways to learn math and science in ChatGPT",
+    "title_zh": "ChatGPT 上线新的数学与科学学习方式",
+    "source": "OpenAI",
+    "source_category": "官方博客",
+    "region": "美国",
+    "published_at": "2026-03-10",
+    "content_type": "新功能上线",
+    "summary": "OpenAI 为 ChatGPT 增加了更适合数学和科学学习的交互式可视化讲解能力。新体验覆盖高中和大学常见知识点，支持用户通过更直观的方式理解概念、做题和备考，而不只是看文字答案。产品重心明显从“能回答”进一步转向“能教会”。",
+    "key_points": [
+      "引入交互式视觉解释，强化数学和科学学习体验",
+      "覆盖高中到大学阶段的多个核心知识点",
+      "适用于概念理解、作业辅助和考试准备",
+      "从答题工具进一步向教学工具演进"
+    ],
+    "tags": ["OpenAI", "ChatGPT", "教育科技", "数学学习", "科学学习"],
+    "importance": "medium",
+    "why_it_matters": "教育场景一直是生成式 AI 的高频入口，但真正难点在于教学交互设计而不是回答本身。OpenAI 往可视化和 pedagogy 靠拢，说明它在争夺长期学习场景与年轻用户心智。",
+    "original_url": "https://openai.com/index/new-ways-to-learn-math-and-science-in-chatgpt/"
+  },
+  {
+    "title": "Introducing GPT-5.4 mini and nano",
+    "title_zh": "OpenAI 发布 GPT-5.4 mini 与 nano",
+    "source": "OpenAI",
+    "source_category": "官方博客",
+    "region": "美国",
+    "published_at": "2026-03-17",
+    "content_type": "新模型发布",
+    "summary": "OpenAI 推出 GPT-5.4 mini 和 nano，定位为高效率、小体量模型，适合高并发工作负载。两者继承 GPT-5.4 的部分核心能力，重点优化 coding 与 subagent 场景，用更低延迟和更低成本覆盖实际生产需求。它标志着 OpenAI 开始更系统地布局分层模型矩阵。",
+    "key_points": [
+      "GPT-5.4 mini 和 nano 面向高吞吐、低成本场景",
+      "强调 coding 与 subagent 工作负载优化",
+      "承接 GPT-5.4 的核心能力但更轻量",
+      "有助于 agent 系统中的多层模型调度"
+    ],
+    "tags": ["OpenAI", "GPT-5.4 mini", "GPT-5.4 nano", "小模型", "agent"],
+    "importance": "high",
+    "why_it_matters": "大模型之外，小模型是 agent 规模化落地的关键。mini 和 nano 的推出，意味着 OpenAI 不再只卖旗舰模型，而是在为多模型编排、成本优化和分工式 agent 架构铺路。",
+    "original_url": "https://openai.com/index/introducing-gpt-5-4-mini-and-nano/"
+  },
+  {
+    "title": "Newsroom",
+    "title_zh": "Anthropic 新闻中心",
+    "source": "Anthropic",
+    "source_category": "官方新闻页",
+    "region": "美国",
+    "published_at": null,
+    "content_type": "入口页",
+    "summary": "这是 Anthropic 的新闻中心入口页，聚合公司新闻、产品更新与合作动态。它本身不是单条产品公告，但适合作为后续自动追踪的一级源头。若做动态监测，这类 newsroom 首页更适合用来发现增量链接，而不是直接抽取正文。",
+    "key_points": [
+      "聚合 Anthropic 官方新闻与更新",
+      "适合作为爬虫或监测器的发现入口",
+      "不对应单一产品动作",
+      "更适合做源站索引而非内容摘要"
+    ],
+    "tags": ["Anthropic", "Newsroom", "官方新闻源", "入口页"],
+    "importance": "low",
+    "why_it_matters": "对追踪系统而言，入口页的价值在于发现新内容而不是直接成为内容本身。它是信息架构里的上游索引节点，适合做 URL 抓取与增量监控。",
+    "original_url": "https://www.anthropic.com/news"
+  },
+  {
+    "title": "Partnering with Mozilla to improve Firefox’s security",
+    "title_zh": "Anthropic 与 Mozilla 合作提升 Firefox 安全性",
+    "source": "Anthropic",
+    "source_category": "官方新闻页",
+    "region": "美国",
+    "published_at": "2026-03-06",
+    "content_type": "重要合作",
+    "summary": "Anthropic 披露与 Mozilla 的安全合作案例，Claude Opus 4.6 在两周内发现了 22 个 Firefox 漏洞，其中 14 个被 Mozilla 认定为高危。Mozilla 最终在 Firefox 148.0 中修复了相关问题。文章强调 AI 已能在复杂软件安全审计中承担更实质性的研究与修复辅助角色。",
+    "key_points": [
+      "Claude Opus 4.6 在两周内发现 22 个 Firefox 漏洞",
+      "其中 14 个被 Mozilla 认定为高危漏洞",
+      "Mozilla 已在 Firefox 148.0 中完成修复",
+      "展示 AI 在真实软件安全流程中的高价值协作能力"
+    ],
+    "tags": ["Anthropic", "Mozilla", "Claude", "Firefox", "安全"],
+    "importance": "high",
+    "why_it_matters": "这类合作不是单纯品牌联名，而是在证明 Claude 能进入高门槛、高信任要求的真实安全工作流。对企业市场来说，这比单纯 benchmark 更能说明产品价值和落地能力。",
+    "original_url": "https://www.anthropic.com/news/mozilla-firefox-security"
+  },
+  {
+    "title": "Sydney will become Anthropic’s fourth office in Asia-Pacific",
+    "title_zh": "Anthropic 将在悉尼设立亚太第四个办公室",
+    "source": "Anthropic",
+    "source_category": "官方新闻页",
+    "region": "澳大利亚及新西兰",
+    "published_at": "2026-03-10",
+    "content_type": "平台扩张",
+    "summary": "Anthropic 宣布将在悉尼开设新办公室，作为其亚太地区第四个办公室，与东京、班加罗尔和首尔并列。公司将此举解释为回应澳大利亚和新西兰市场日益增长的企业需求。虽然它不是直接的功能更新，但属于 AI 平台的区域扩张动作。",
+    "key_points": [
+      "Anthropic 将在悉尼开设新办公室",
+      "悉尼将成为其亚太第四个办公室",
+      "目标市场为澳大利亚和新西兰企业生态",
+      "反映 Claude 商业化需求在亚太继续增长"
+    ],
+    "tags": ["Anthropic", "Claude", "亚太扩张", "悉尼", "企业市场"],
+    "importance": "medium",
+    "why_it_matters": "区域落地往往意味着销售、合作伙伴和本地合规体系同步推进。对 AI 公司而言，开办公室不是简单招聘动作，而是商业化基础设施前移，说明其亚太 enterprise 战略在加速。",
+    "original_url": "https://www.anthropic.com/news/sydney-fourth-office-asia-pacific"
+  },
+  {
+    "title": "Introducing The Anthropic Institute",
+    "title_zh": "Anthropic 成立 Anthropic Institute",
+    "source": "Anthropic",
+    "source_category": "官方新闻页",
+    "region": "美国",
+    "published_at": "2026-03-11",
+    "content_type": "新机构发布",
+    "summary": "Anthropic 宣布成立 Anthropic Institute，聚焦更强 AI 系统将对社会带来的关键挑战。该机构将整合公司内部研究成果，对外提供可供研究者和公众使用的信息与分析。虽然偏研究与治理，但本质上是在为未来更强模型铺设制度化解释与传播层。",
+    "key_points": [
+      "Anthropic 新设 Institute 作为独立研究与对外传播机制",
+      "关注更强 AI 对社会的关键影响",
+      "整合公司内部研究并对外输出",
+      "属于治理与研究生态建设动作"
+    ],
+    "tags": ["Anthropic", "AI治理", "研究机构", "Institute"],
+    "importance": "medium",
+    "why_it_matters": "当模型能力加速迭代，单靠产品公告已不足以支撑公众与政策沟通。Anthropic 把治理和研究传播机构化，说明头部公司开始争夺“谁来定义 AI 风险叙事”的话语权。",
+    "original_url": "https://www.anthropic.com/news/the-anthropic-institute"
+  },
+  {
+    "title": "Anthropic invests $100 million into the Claude Partner Network",
+    "title_zh": "Anthropic 向 Claude Partner Network 投入 1 亿美元",
+    "source": "Anthropic",
+    "source_category": "官方新闻页",
+    "region": "美国",
+    "published_at": "2026-03-12",
+    "content_type": "生态建设",
+    "summary": "Anthropic 推出 Claude Partner Network，并宣布在 2026 年初始投入 1 亿美元支持合作伙伴培训、技术支持和联合市场拓展。该计划面向帮助企业部署 Claude 的服务伙伴与咨询伙伴，核心目标是扩大企业采用速度和交付能力。它是一项很明确的生态与渠道扩张动作。",
+    "key_points": [
+      "Anthropic 推出 Claude Partner Network",
+      "2026 年初始投入 1 亿美元",
+      "提供培训、技术认证和联合市场支持",
+      "面向帮助企业落地 Claude 的合作伙伴"
+    ],
+    "tags": ["Anthropic", "Claude", "Partner Network", "生态建设", "企业服务"],
+    "importance": "high",
+    "why_it_matters": "企业 AI 竞争已不只是模型能力，而是交付网络、实施伙伴和行业解决方案速度。Anthropic 砸钱做 partner ecosystem，说明它在走更成熟的软件公司路线，而不是只做 API 供应商。",
+    "original_url": "https://www.anthropic.com/news/claude-partner-network"
+  },
+  {
+    "title": "Gemini 3.1 Pro: Announcing our latest Gemini AI model",
+    "title_zh": "Google 发布 Gemini 3.1 Pro",
+    "source": "Google",
+    "source_category": "官方博客",
+    "region": "美国",
+    "published_at": "2026-02-19",
+    "content_type": "新模型发布",
+    "summary": "Google 发布 Gemini 3.1 Pro，将其定位为更聪明、更适合复杂问题求解的新基线模型。官方强调其推理能力显著提升，并在 ARC-AGI-2 等 benchmark 上取得更高成绩。该版本先以 preview 形式发布，后续将继续增强 agentic workflow 相关能力。",
+    "key_points": [
+      "Gemini 3.1 Pro 是面向复杂任务的新基线模型",
+      "核心卖点是更强推理能力",
+      "在 ARC-AGI-2 上取得 77.1% 验证分数",
+      "先以 preview 方式发布，后续再推进 GA"
+    ],
+    "tags": ["Google", "Gemini 3.1 Pro", "大模型", "推理模型", "preview"],
+    "importance": "high",
+    "why_it_matters": "Google 这次不是只讲多模态，而是突出复杂问题求解与 agent 工作流，方向与 OpenAI、Anthropic 越来越趋同。头部模型竞争已进入谁能成为复杂知识工作默认底座的阶段。",
+    "original_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-1-pro/"
+  },
+  {
+    "title": "Flow updates: New changes to Google AI video editing tool",
+    "title_zh": "Google 更新 Flow 视频编辑工具",
+    "source": "Google",
+    "source_category": "官方博客",
+    "region": "美国",
+    "published_at": "2026-02-25",
+    "content_type": "新功能上线",
+    "summary": "Google 更新 AI 视频编辑工具 Flow，重点加入更自然的编辑与更精细的控制能力。官方展示了套索工具、自然语言局部编辑，以及更灵活的素材管理方式，包括搜索、筛选、排序和素材集合管理。整体方向是在把生成视频从一次性输出推进到可迭代创作流程。",
+    "key_points": [
+      "新增更自然的图像与视频编辑能力",
+      "支持使用套索工具进行局部选择与修改",
+      "可通过自然语言对局部区域精细调整",
+      "新增素材网格与集合管理，提升创作协作效率"
+    ],
+    "tags": ["Google", "Flow", "视频生成", "视频编辑", "创作工具"],
+    "importance": "medium",
+    "why_it_matters": "AI 视频工具真正难的是后编辑和反复修改，而不是第一次生成。Flow 朝“可控编辑软件”而不是“纯生成玩具”演进，意味着 Google 正在补齐创作者工作流中最关键的一环。",
+    "original_url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/flow-updates-february-2026/"
+  },
+  {
+    "title": "Generate your own Cinematic Video Overviews in NotebookLM",
+    "title_zh": "NotebookLM 推出 Cinematic Video Overviews",
+    "source": "Google",
+    "source_category": "官方博客",
+    "region": "美国",
+    "published_at": "2026-03-04",
+    "content_type": "新功能上线",
+    "summary": "NotebookLM 推出 Cinematic Video Overviews，将原本偏 narrated slides 的视频总结升级为更沉浸、更具视觉叙事感的视频生成能力。该功能结合 Gemini 3、Nano Banana Pro 和 Veo 3，为用户资料自动生成更连贯的动画和视觉呈现。Google 显然在把 NotebookLM 从研究笔记工具推向更强的知识表达平台。",
+    "key_points": [
+      "Cinematic Video Overviews 是 NotebookLM 的新视频能力",
+      "结合 Gemini 3、Nano Banana Pro 和 Veo 3",
+      "从简单旁白幻灯片升级为更沉浸的视频叙事",
+      "可根据用户资料自动决定叙事结构与视觉风格"
+    ],
+    "tags": ["Google", "NotebookLM", "视频总结", "知识工具", "Veo"],
+    "importance": "high",
+    "why_it_matters": "这一步让 NotebookLM 从‘帮你读’变成‘帮你表达’。一旦知识整理、总结和视频化输出连在一起，它就更接近面向学生、研究者和内容创作者的一体化生产平台。",
+    "original_url": "https://blog.google/innovation-and-ai/products/notebooklm/generate-your-own-cinematic-video-overviews-in-notebooklm/"
+  },
+  {
+    "title": "Announcing Premium Sources",
+    "title_zh": "Perplexity 推出 Premium Sources",
+    "source": "Perplexity",
+    "source_category": "官方博客",
+    "region": "美国",
+    "published_at": null,
+    "content_type": "新功能上线",
+    "summary": "Perplexity 推出 Premium Sources，让系统在处理高价值研究类问题时调用更优质的信息源，形成更完整的市场视图与研究输出。文章重点强调该能力适用于行业分析、市场研究和复杂商业问题。它本质上是在提升 Perplexity 在深度研究场景中的信息质量与专业可信度。",
+    "key_points": [
+      "Premium Sources 面向高质量研究信息调用",
+      "适用于市场分析、行业 mapping 与投资研究类问题",
+      "提升复杂问题下的信息源质量和输出深度",
+      "强化 Perplexity 的研究型产品定位"
+    ],
+    "tags": ["Perplexity", "Premium Sources", "研究工具", "信息源", "搜索"],
+    "importance": "medium",
+    "why_it_matters": "在 AI 搜索赛道里，答案质量越来越取决于信息源质量而不是语言模型本身。Premium Sources 说明 Perplexity 正试图把‘检索层优势’做成产品护城河，尤其面向高价值知识工作场景。",
+    "original_url": "https://www.perplexity.ai/pl/hub/blog/announcing-premium-sources"
+  },
+  {
+    "title": "Computer for Enterprise",
+    "title_zh": "Perplexity 面向企业推出 Computer",
+    "source": "Perplexity",
+    "source_category": "官方博客",
+    "region": "美国",
+    "published_at": null,
+    "content_type": "新产品发布",
+    "summary": "Perplexity 将 Computer 扩展到企业场景，支持财务、法务、营销等团队在隔离云环境中执行任务。产品强调 SOC 2 Type II、SAML SSO、审计日志和管理员控制，并支持安全浏览器与代码执行。它代表 Perplexity 正把 agent 从个人效率工具推进到企业受控执行环境。",
+    "key_points": [
+      "Computer for Enterprise 面向企业团队开放",
+      "覆盖财务、法务、营销等高频知识工作场景",
+      "任务在隔离云环境中执行，强调安全与合规",
+      "具备 SOC 2、SSO、审计日志和管理员控制"
+    ],
+    "tags": ["Perplexity", "Computer", "Enterprise", "agent", "企业AI"],
+    "importance": "high",
+    "why_it_matters": "企业客户真正关心的是安全、审计和权限，不是 demo。Perplexity 如果能把 Computer 做成受控企业执行层，就有机会从‘搜索产品’升级成‘企业 agent 平台’。",
+    "original_url": "https://www.perplexity.ai/pl/hub/blog/computer-for-enterprise"
+  },
+  {
+    "title": "Agent API: A Managed Runtime for Agentic Workflows",
+    "title_zh": "Perplexity 发布 Agent API：面向 Agent 工作流的托管运行时",
+    "source": "Perplexity",
+    "source_category": "官方博客",
+    "region": "美国",
+    "published_at": "2026-03-11",
+    "content_type": "API/开发者工具",
+    "summary": "Perplexity 发布 Agent API，将 agentic workflow 抽象为一种新的计算模型。开发者向 API 提交目标与工具集后，模型会自动进行计划拆解、工具选择、执行、观察和迭代。它试图把 agent 执行链路从应用层产品能力沉淀为开发者可调用的基础设施。",
+    "key_points": [
+      "Agent API 将 agentic loop 抽象为托管运行时",
+      "模型可自动拆解目标、选择工具并迭代执行",
+      "支持结合 CRM、网页搜索、URL 抓取等工具",
+      "把产品级 agent 能力下放给开发者使用"
+    ],
+    "tags": ["Perplexity", "Agent API", "开发者工具", "agent workflow", "API"],
+    "importance": "high",
+    "why_it_matters": "一旦 agent 不只是产品功能，而是可调用 runtime，Perplexity 的定位就从 AI 搜索应用扩展到 agent 基础设施提供商。这个方向更接近平台层竞争，商业想象空间更大。",
+    "original_url": "https://www.perplexity.ai/pl/hub/blog/agent-api-a-managed-runtime-for-agentic-workflows"
+  },
+  {
+    "title": "What We Shipped - March 6, 2026",
+    "title_zh": "Perplexity 更新日志：2026 年 3 月 6 日版本",
+    "source": "Perplexity",
+    "source_category": "官方更新日志",
+    "region": "美国",
+    "published_at": "2026-03-06",
+    "content_type": "功能更新合集",
+    "summary": "这是 Perplexity 的 changelog 页面，汇总了 2026 年 3 月 6 日前后的若干功能更新。页面重点展示了 Computer 的 Custom Skills，允许用户教会 Computer 一次任务流程并长期复用。相比单一公告，这类 changelog 更适合作为高频产品动态信号源。",
+    "key_points": [
+      "属于 Perplexity 的高频 changelog 页面",
+      "重点功能之一是 Computer 的 Custom Skills",
+      "可将重复任务固化为可复用技能",
+      "适合作为持续跟踪产品迭代的源头"
+    ],
+    "tags": ["Perplexity", "changelog", "Computer", "Custom Skills", "产品迭代"],
+    "importance": "medium",
+    "why_it_matters": "很多真正影响用户体验的产品变化并不会单独发大稿，而是藏在 changelog。对 AI 动态追踪产品来说，这类页面是非常高价值的高频信号层。",
+    "original_url": "https://www.perplexity.ai/changelog/what-we-shipped---march-6-2026"
+  },
+  {
+    "title": "Cursor agents can now control their own computers",
+    "title_zh": "Cursor Agent 已可控制自己的电脑环境",
+    "source": "Cursor",
+    "source_category": "官方博客",
+    "region": "美国",
+    "published_at": "2026-02-24",
+    "content_type": "新功能上线",
+    "summary": "Cursor 为 agent 增加了对独立虚拟机环境的控制能力，使其不仅能写代码，还能直接使用软件、测试修改并产出视频、截图和日志等验证材料。文章清楚表明 Cursor 正从编辑器内辅助编程，走向具备更强执行能力的自治 coding agent。computer use 能力在这里直接嵌入开发工作流。",
+    "key_points": [
+      "Cursor agent 可在独立虚拟机中操作完整开发环境",
+      "可测试修改结果并生成截图、日志与视频",
+      "突破只会写代码、不会验证结果的上限",
+      "是 coding agent 向更强自治能力演进的重要一步"
+    ],
+    "tags": ["Cursor", "computer use", "coding agent", "虚拟机", "开发工具"],
+    "importance": "high",
+    "why_it_matters": "AI 编程竞争的下一阶段不是补全，而是执行。Cursor 把 agent 放进可操作的完整开发环境，相当于把‘写代码’升级为‘交付并自证结果’，这会显著拉开与普通 IDE 助手的差距。",
+    "original_url": "https://cursor.com/blog/agent-computer-use"
+  },
+  {
+    "title": "Closing the code review loop with Bugbot Autofix",
+    "title_zh": "Cursor 推出 Bugbot Autofix，闭环代码审查",
+    "source": "Cursor",
+    "source_category": "官方博客",
+    "region": "美国",
+    "published_at": "2026-02-26",
+    "content_type": "新功能上线",
+    "summary": "Cursor 为 Bugbot 增加 Autofix 功能，使其不仅能在 PR 中发现问题，还能自动生成修复建议。Autofix 会在独立虚拟机中运行云端 agent 测试软件，超过 35% 的改动最终被合并进基础 PR。该功能已结束 beta，向所有 Bugbot 用户开放。",
+    "key_points": [
+      "Bugbot 可在 PR 审查中自动生成修复方案",
+      "Autofix 依赖云端 agent 在虚拟机中测试代码",
+      "超过 35% 的 Autofix 改动被合并",
+      "功能已从 beta 转为正式开放"
+    ],
+    "tags": ["Cursor", "Bugbot", "Autofix", "code review", "PR"],
+    "importance": "high",
+    "why_it_matters": "自动修 PR 比自动补全更接近团队真实协作价值，因为它直接切入 review bottleneck。谁能把 code review 做成半自动闭环，谁就更可能拿下企业工程团队。",
+    "original_url": "https://cursor.com/blog/bugbot-autofix"
+  },
+  {
+    "title": "Cursor is now available in JetBrains IDEs",
+    "title_zh": "Cursor 已接入 JetBrains IDE",
+    "source": "Cursor",
+    "source_category": "官方博客",
+    "region": "美国",
+    "published_at": "2026-03-04",
+    "content_type": "平台扩张",
+    "summary": "Cursor 通过 Agent Client Protocol 接入 IntelliJ IDEA、PyCharm、WebStorm 等 JetBrains IDE。此举让依赖 Java 和多语言开发的工程师，也可以在熟悉的 IDE 中使用 Cursor 的 frontier model 与 agent-driven development 能力。它明显是在拓展 Cursor 的分发入口和用户覆盖面。",
+    "key_points": [
+      "通过 ACP 接入 JetBrains IDE 生态",
+      "覆盖 IntelliJ IDEA、PyCharm、WebStorm 等产品",
+      "让多语言开发者可在原有 IDE 中使用 Cursor",
+      "支持调用多家 frontier 模型进行 agent 开发"
+    ],
+    "tags": ["Cursor", "JetBrains", "ACP", "IDE", "开发者工具"],
+    "importance": "high",
+    "why_it_matters": "这一步很关键，因为 JetBrains 用户群往往更偏重度工程场景。Cursor 不再要求用户迁移 IDE，而是进入用户原本的工作流，这会直接降低 adoption friction。",
+    "original_url": "https://cursor.com/blog/jetbrains-acp"
+  },
+  {
+    "title": "Build agents that run automatically",
+    "title_zh": "Cursor 推出可自动运行的 Agent Automations",
+    "source": "Cursor",
+    "source_category": "官方博客",
+    "region": "美国",
+    "published_at": "2026-03-05",
+    "content_type": "新产品发布",
+    "summary": "Cursor 发布 Automations，允许用户构建 always-on agents，让软件工程中的部分流程自动持续运行。产品目标是升级软件工程流水线，把重复性 chores、review 和监控任务交给长期在线的 agent。它让 Cursor 从单次交互工具向持续运行系统更进一步。",
+    "key_points": [
+      "Cursor Automations 支持 always-on agents",
+      "覆盖软件工程流水线中的重复任务与监控环节",
+      "强调自动持续运行而非单次对话触发",
+      "适合工程团队构建长期运行的 agent 流程"
+    ],
+    "tags": ["Cursor", "Automations", "always-on agents", "软件工程", "agent"],
+    "importance": "high",
+    "why_it_matters": "从‘问一下 AI’到‘让 AI 持续干活’，中间隔着完整的产品架构升级。Automations 是 agent 商业价值放大的关键，因为持续运行才能真正替代部分人力流程。",
+    "original_url": "https://cursor.com/blog/automations"
+  },
+  {
+    "title": "Over 30 new plugins join the Cursor Marketplace",
+    "title_zh": "Cursor Marketplace 新增 30 多个插件",
+    "source": "Cursor",
+    "source_category": "官方博客",
+    "region": "美国",
+    "published_at": "2026-03-11",
+    "content_type": "生态建设",
+    "summary": "Cursor 宣布 Marketplace 新增 30 多个插件，合作方包括 Atlassian、Datadog、GitLab、Glean、Hugging Face、monday.com 和 PlanetScale。新增插件让 Cursor 能够读取、写入并在更多工具栈中执行动作，增强与现有企业软件环境的连接能力。其重点已明显从单一 IDE 功能转向生态层扩展。",
+    "key_points": [
+      "Marketplace 新增 30 多个插件",
+      "覆盖工程、数据、知识和协作工具栈",
+      "Cursor 可在更多系统中读写并触发动作",
+      "生态能力提升 agent 的真实可操作范围"
+    ],
+    "tags": ["Cursor", "Marketplace", "插件生态", "集成", "企业工具"],
+    "importance": "medium",
+    "why_it_matters": "agent 的上限取决于可连接系统数量。插件生态越强，Cursor 越像平台而不是编辑器插件，也越有机会进入企业核心工作流。",
+    "original_url": "https://cursor.com/blog/new-plugins"
+  },
+  {
+    "title": "Securing our codebase with autonomous agents",
+    "title_zh": "Cursor 用自治 Agent 保护自身代码库",
+    "source": "Cursor",
+    "source_category": "官方博客",
+    "region": "美国",
+    "published_at": "2026-03-16",
+    "content_type": "安全能力更新",
+    "summary": "Cursor 披露其内部如何用 Automations 构建一组安全 agent，以持续识别和修复代码库中的漏洞。文章提到在 PR 速度提升 5 倍后，传统静态分析和代码所有权机制已不足以应对规模增长，因此团队转向 agent 化安全流程。它展示了 Cursor 把自家产品能力用于自身工程体系的案例。",
+    "key_points": [
+      "Cursor 内部使用 Automations 构建安全 agent 集群",
+      "在 PR 速度 5 倍增长背景下应对安全压力",
+      "持续识别并修复代码库漏洞",
+      "体现 agent 在内部 DevSecOps 流程中的实战应用"
+    ],
+    "tags": ["Cursor", "安全代理", "Automations", "DevSecOps", "内部实践"],
+    "importance": "medium",
+    "why_it_matters": "自用案例很重要，因为它能说明产品不只是 demo。Cursor 把 agent 用于自己高强度工程环境，相当于在用内部实践为外部 enterprise 叙事背书。",
+    "original_url": "https://cursor.com/blog/security-agents"
+  },
+  {
+    "title": "The Tech Making AI Agents Safe",
+    "title_zh": "Amjad Masad 讨论让 AI Agent 更安全的底层技术",
+    "source": "Amjad Masad",
+    "source_category": "公开账号",
+    "region": "美国",
+    "published_at": null,
+    "content_type": "创始人动态",
+    "summary": "该链接对应 Amjad Masad 在 X 上的公开动态，核心主题是“让 AI agent 更安全的技术”。由于正文抓取受限，能确认这是高信号的 builder 观点输出，但不适合过度提炼具体实现细节。对追踪系统而言，这类内容更适合作为信号触发器，再回溯相关产品或技术文章。",
+    "key_points": [
+      "来自 Replit CEO Amjad Masad 的公开 X 动态",
+      "主题聚焦 AI agent 的安全机制",
+      "属于高信号 builder 观点，而非完整产品公告",
+      "适合作为后续追踪线索而非单独深度摘要"
+    ],
+    "tags": ["Amjad Masad", "X", "AI agents", "安全", "builder signal"],
+    "importance": "low",
+    "why_it_matters": "创始人账号经常提前释放产品方向和技术优先级，但社交平台内容碎片化、上下文不完整。对于追踪产品动态，最适合把它作为早期预警信号，而不是最终事实来源。",
+    "original_url": "https://x.com/amasad/status/2005904266980905070"
+  },
+  {
+    "title": "The best AI agents in 2026",
+    "title_zh": "Product Hunt AI Agents 分类页",
+    "source": "Product Hunt",
+    "source_category": "新品平台",
+    "region": "全球",
+    "published_at": null,
+    "content_type": "榜单/分类页",
+    "summary": "这是 Product Hunt 的 AI agents 分类页，汇总了平台上与 AI agent 相关的产品。它本身不是单条产品更新，而是适合用来发现新产品、新项目与社区热度变化。对追踪系统来说，这类页面更适合作为发现层，而不是内容层。",
+    "key_points": [
+      "属于 Product Hunt 的 AI agents 分类入口",
+      "可用于发现新上架 AI agent 产品",
+      "更适合做产品发现与热度观察",
+      "不对应单一产品能力更新"
+    ],
+    "tags": ["Product Hunt", "AI agents", "新品发现", "分类页", "社区热度"],
+    "importance": "medium",
+    "why_it_matters": "新品平台的价值不是信息深，而是发现早。很多新工具会先在 Product Hunt 试水，对做硅谷 AI 产品动态监控来说，它是捕捉新项目和市场情绪的重要上游来源。",
+    "original_url": "https://www.producthunt.com/categories/ai-agents"
+  },
+  {
+    "title": "Trending repositories on GitHub today",
+    "title_zh": "GitHub Trending 今日热门仓库",
+    "source": "GitHub",
+    "source_category": "开源社区",
+    "region": "全球",
+    "published_at": null,
+    "content_type": "榜单/趋势页",
+    "summary": "这是 GitHub Trending 的热门仓库入口页，反映开源社区的即时关注方向。它并不等于 AI 产品公告，但非常适合发现新开源框架、agent 工具和开发者热点。对于 AI 动态追踪系统，这是一层偏开发者生态的趋势信号。",
+    "key_points": [
+      "GitHub Trending 反映当日高热仓库",
+      "适合发现开源 AI 工具与 agent 项目",
+      "更偏开发者生态与社区热度观察",
+      "不是单一项目的官方发布页"
+    ],
+    "tags": ["GitHub", "Trending", "开源社区", "AI工具", "开发者趋势"],
+    "importance": "medium",
+    "why_it_matters": "很多真正影响生态的 AI 工具并不会先上官方媒体，而是先在 GitHub 爆红。Trending 是发现技术趋势和开源新势力的高价值入口，对 builder 视角尤其重要。",
+    "original_url": "https://github.com/trending"
+  },
+  {
+    "title": "Andrej Karpathy X post on autoresearch",
+    "title_zh": "Karpathy 发布 autoresearch 项目相关动态",
+    "source": "Andrej Karpathy",
+    "source_category": "公开账号",
+    "region": "美国",
+    "published_at": null,
+    "content_type": "创始人动态",
+    "summary": "该链接对应 Andrej Karpathy 在 X 上发布的 autoresearch 项目动态。公开可见信息显示，他将 autoresearch 打包成一个可独立运行的最小仓库，方便开发者试玩与复现。内容偏实验性 builder 信号，代表 agent 参与研究流程这一方向正在被持续公开推进。",
+    "key_points": [
+      "Karpathy 发布 autoresearch 相关公开动态",
+      "将项目整理为更易上手的最小仓库",
+      "强调让开发者可以快速试玩与实验",
+      "属于高信号实验方向，而非正式商业产品"
+    ],
+    "tags": ["Karpathy", "X", "autoresearch", "AI research", "builder signal"],
+    "importance": "medium",
+    "why_it_matters": "Karpathy 的公开实验往往会影响开发者社区的关注方向。虽然不是正式产品发布，但这类信号常常提前预示下一波工具形态与研究范式，值得纳入追踪体系。",
+    "original_url": "https://x.com/karpathy/status/2030371219518931079"
+  }
+]

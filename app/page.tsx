@@ -1,65 +1,166 @@
-import Image from "next/image";
+'use client';
+
+import { useState, useMemo } from 'react';
+import Header from '@/app/components/Header';
+import DashboardStats from '@/app/components/DashboardStats';
+import FilterBar from '@/app/components/FilterBar';
+import FilterFavorites from '@/app/components/FilterFavorites';
+import UpdateCard from '@/app/components/UpdateCard';
+import UpdateDetailModal from '@/app/components/UpdateDetailModal';
+import updates, { getStats, getSourceCategories, getAllTags } from '@/app/data/updates';
+import { Update, SourceCategory, Importance } from '@/app/types';
+import { useFavorites, getUpdateId } from '@/app/hooks/useFavorites';
 
 export default function Home() {
+  // 状态管理
+  const [searchQuery, setSearchQuery] = useState('');
+  const [selectedSourceCategory, setSelectedSourceCategory] = useState<SourceCategory | 'all'>('all');
+  const [selectedTags, setSelectedTags] = useState<string[]>([]);
+  const [selectedImportance, setSelectedImportance] = useState<Importance | 'all'>('all');
+  const [selectedUpdate, setSelectedUpdate] = useState<Update | null>(null);
+  const [showOnlyFavorites, setShowOnlyFavorites] = useState(false);
+
+  // 收藏功能
+  const { isFavorite } = useFavorites();
+
+  // 获取所有可用的来源类别和标签
+  const sourceCategories = getSourceCategories(updates);
+  const allTags = getAllTags(updates);
+
+  // 筛选逻辑
+  const filteredUpdates = useMemo(() => {
+    return updates.filter((update) => {
+      // 搜索筛选
+      const matchesSearch =
+        searchQuery === '' ||
+        update.title_zh.toLowerCase().includes(searchQuery.toLowerCase()) ||
+        update.title.toLowerCase().includes(searchQuery.toLowerCase()) ||
+        update.summary.toLowerCase().includes(searchQuery.toLowerCase()) ||
+        update.source.toLowerCase().includes(searchQuery.toLowerCase());
+
+      // 来源类别筛选
+      const matchesSourceCategory =
+        selectedSourceCategory === 'all' || update.source_category === selectedSourceCategory;
+
+      // 重要度筛选
+      const matchesImportance =
+        selectedImportance === 'all' || update.importance === selectedImportance;
+
+      // 标签筛选（如果选择了标签，则至少匹配一个）
+      const matchesTags =
+        selectedTags.length === 0 ||
+        selectedTags.some((tag) => update.tags.includes(tag));
+
+      // 收藏筛选
+      const matchesFavorites =
+        !showOnlyFavorites || isFavorite(getUpdateId(update.original_url));
+
+      return matchesSearch && matchesSourceCategory && matchesImportance && matchesTags && matchesFavorites;
+    });
+  }, [searchQuery, selectedSourceCategory, selectedImportance, selectedTags, showOnlyFavorites, isFavorite]);
+
+  // 排序：按时间倒序（published_at 为 null 的排最后）
+  const sortedUpdates = useMemo(() => {
+    return [...filteredUpdates].sort((a, b) => {
+      const dateA = a.published_at ? new Date(a.published_at).getTime() : 0;
+      const dateB = b.published_at ? new Date(b.published_at).getTime() : 0;
+      return dateB - dateA;
+    });
+  }, [filteredUpdates]);
+
+  // 统计数据
+  const stats = getStats(filteredUpdates);
+
+  // 事件处理
+  const handleTagToggle = (tag: string) => {
+    setSelectedTags((prev) =>
+      prev.includes(tag) ? prev.filter((t) => t !== tag) : [...prev, tag]
+    );
+  };
+
+  const handleClearFilters = () => {
+    setSelectedSourceCategory('all');
+    setSelectedTags([]);
+    setSelectedImportance('all');
+    setSearchQuery('');
+  };
+
   return (
-    <div className="flex min-h-screen items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex min-h-screen w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
+    <div className="min-h-screen bg-gray-50">
+      <div className="container mx-auto px-4 py-8 max-w-7xl">
+        <Header searchQuery={searchQuery} onSearchChange={setSearchQuery} />
+
+        <DashboardStats
+          total={stats.total}
+          highImportance={stats.highImportance}
+          sources={stats.sources}
+          latestDate={stats.latestDate}
         />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the page.tsx file.
-          </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
-          </p>
+
+        <FilterFavorites
+          showOnlyFavorites={showOnlyFavorites}
+          onToggle={setShowOnlyFavorites}
+        />
+
+        <FilterBar
+          sourceCategories={sourceCategories}
+          allTags={allTags}
+          selectedSourceCategory={selectedSourceCategory}
+          selectedTags={selectedTags}
+          selectedImportance={selectedImportance}
+          onSourceCategoryChange={setSelectedSourceCategory}
+          onTagToggle={handleTagToggle}
+          onImportanceChange={setSelectedImportance}
+          onClearFilters={handleClearFilters}
+        />
+
+        {/* 动态列表 */}
+        <div className="mb-12">
+          <div className="flex items-center justify-between mb-6">
+            <h2 className="text-2xl font-bold text-gray-900">
+              动态追踪 {sortedUpdates.length > 0 && `(${sortedUpdates.length})`}
+            </h2>
+            <p className="text-gray-500 text-sm">
+              按发布时间倒序排列
+            </p>
+          </div>
+
+          {sortedUpdates.length === 0 ? (
+            <div className="text-center py-12 bg-white rounded-xl border border-gray-200">
+              <p className="text-gray-500 text-lg">没有找到匹配的动态</p>
+              <button
+                onClick={handleClearFilters}
+                className="mt-4 text-blue-600 hover:text-blue-800 font-medium"
+              >
+                清除所有筛选条件
+              </button>
+            </div>
+          ) : (
+            <div className="space-y-4">
+              {sortedUpdates.map((update) => (
+                <UpdateCard
+                  key={`${update.source}-${update.title}`}
+                  update={update}
+                  onViewDetail={setSelectedUpdate}
+                />
+              ))}
+            </div>
+          )}
         </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={16}
-            />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
+
+        {/* 详情弹窗 */}
+        <UpdateDetailModal
+          update={selectedUpdate}
+          onClose={() => setSelectedUpdate(null)}
+        />
+      </div>
+
+      {/* 页脚 */}
+      <footer className="border-t border-gray-200 py-6 text-center text-gray-500 text-sm">
+        <div className="container mx-auto px-4">
+          <p>AI Product Radar © 2026 • 全球 AI 产品动态追踪工具 • 数据仅供参考，请以官方信息为准</p>
         </div>
-      </main>
+      </footer>
     </div>
   );
 }
